@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresco Fragrances — Modern Luxury Fragrance</title>
+  <meta name="description" content="Fresco Fragrances. Modern fragrances that don't demand attention — they naturally earn it. Discover the collection." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="loader" id="loader">
+    <img src="assets/fresco-logo-crimson.png" alt="Fresco Fragrances" />
+    <span class="loader__bar"><i></i></span>
+  </div>
+
+  <!-- Announcement -->
+  <div class="announce">
+    <div class="announce__track">
+      <span>Seduction V1 — Coming soon. Join the waitlist</span>
+      <span class="dot">·</span>
+      <span>Complimentary express shipping across Australia</span>
+      <span class="dot">·</span>
+      <span>Every order presented in signature Fresco packaging</span>
+      <span class="dot">·</span>
+      <span>Seduction V1 — Coming soon. Join the waitlist</span>
+      <span class="dot">·</span>
+      <span>Complimentary express shipping across Australia</span>
+      <span class="dot">·</span>
+      <span>Every order presented in signature Fresco packaging</span>
+      <span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="header__nav header__nav--left">
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+      <a href="#collection">Shop</a>
+      <a href="#house">The House</a>
+      <a href="#seduction">Coming Soon</a>
+    </nav>
+    <a href="#top" class="header__logo" aria-label="Fresco Fragrances home">
+      <img src="assets/fresco-logo-crimson.png" alt="Fresco Fragrances" />
+    </a>
+    <nav class="header__nav header__nav--right">
+      <a href="#craft" class="hide-sm">Craft</a>
+      <button class="icon-btn hide-sm" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
+      <button class="icon-btn hide-sm" aria-label="Account">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c1.2-4.2 4.4-6.3 8-6.3s6.8 2.1 8 6.3"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" id="cartOpen" aria-label="Cart">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.5H6.2z"/><path d="M9 8V6.5a3 3 0 016 0V8"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#collection">Shop</a>
+    <a href="#house">The House</a>
+    <a href="#seduction">Coming Soon</a>
+    <a href="#craft">Craft</a>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO — brand first -->
+    <section class="hero">
+      <div class="hero__canvas" id="heroCanvas">
+        <img class="hero__fallback" src="assets/sensation-v1-cutout.png" alt="Fresco Fragrances bottle" />
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow reveal">Fresco Fragrances · Maison de Parfum</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Presence,</span></span>
+          <span class="line"><span><em>naturally</em></span></span>
+          <span class="line"><span>earned.</span></span>
+        </h1>
+        <p class="hero__tag reveal">Modern fragrances for those who value confidence, character and effortless sophistication.</p>
+        <div class="hero__ctas reveal">
+          <a href="#collection" class="btn btn--dark"><span>Shop the Collection</span></a>
+          <a href="#house" class="btn btn--link">Our Story</a>
+        </div>
+      </div>
+
+      <aside class="hero__switch reveal" id="heroSwitch">
+        <button class="is-active" data-bottle="0"><i style="--c:#b3111c"></i><span>Sensation V1</span></button>
+        <button data-bottle="1"><i style="--c:#e8559a"></i><span>Seduction V1 <small>Coming soon</small></span></button>
+      </aside>
+
+      <div class="hero__scroll"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- Brand statement -->
+    <section class="statement">
+      <p class="eyebrow reveal">The Fresco Belief</p>
+      <p class="statement__text reveal-words">
+        A great fragrance shouldn’t need to demand attention. It should naturally earn it.
+      </p>
+    </section>
+
+    <!-- COLLECTION (Shopify-style grid) -->
+    <section class="collection" id="collection">
+      <div class="collection__head">
+        <div>
+          <p class="eyebrow reveal">Shop</p>
+          <h2 class="section-title reveal">The <em>Collection</em></h2>
+        </div>
+        <div class="filters reveal">
+          <button class="is-active" data-filter="all">All</button>
+          <button data-filter="available">Available</button>
+          <button data-filter="soon">Coming Soon</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="pcard reveal" data-status="available">
+          <div class="pcard__media">
+            <span class="pcard__badge">Signature</span>
+            <img class="pcard__img" src="assets/sensation-v1-cutout.png" alt="Sensation V1" />
+            <img class="pcard__img pcard__img--alt" src="assets/sensation-botanical.jpg" alt="" />
+            <button class="pcard__quick" data-add="sensation-v1"><span>Add to Bag</span></button>
+          </div>
+          <div class="pcard__info">
+            <div>
+              <h3>Sensation V1</h3>
+              <p>Eau de Parfum · 50 ml</p>
+            </div>
+            <span class="pcard__price">$200 AUD</span>
+          </div>
+          <p class="pcard__note">Fresh, clean and distinctive. Confidence that leaves an impression.</p>
+        </article>
+
+        <article class="pcard reveal" data-status="soon">
+          <div class="pcard__media pcard__media--blend">
+            <span class="pcard__badge pcard__badge--soon">Coming Soon</span>
+            <img class="pcard__img" src="assets/seduction-v1.jpg" alt="Seduction V1" />
+            <a href="#seduction" class="pcard__quick"><span>Join the Waitlist</span></a>
+          </div>
+          <div class="pcard__info">
+            <div>
+              <h3>Seduction V1</h3>
+              <p>Eau de Parfum · 50 ml</p>
+            </div>
+            <span class="pcard__price pcard__price--soon">Coming Soon</span>
+          </div>
+          <p class="pcard__note">The next chapter from the House of Fresco.</p>
+        </article>
+
+        <article class="pcard pcard--more reveal" data-status="soon">
+          <div class="pcard__media pcard__media--more">
+            <div class="more">
+              <img src="assets/fresco-logo-crimson.png" alt="Fresco" />
+              <p>New creations<br/><em>in the atelier.</em></p>
+              <a href="#newsletter" class="btn btn--link">Be the first to know</a>
+            </div>
+          </div>
+          <div class="pcard__info">
+            <div>
+              <h3>Future Releases</h3>
+              <p>The collection continues to grow</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- THE HOUSE -->
+    <section class="house" id="house">
+      <div class="house__media reveal">
+        <img src="assets/editorial-hanging.jpg" alt="Fresco packaging and bottle suspended by red thread" />
+      </div>
+      <div class="house__copy">
+        <p class="eyebrow reveal">The House of Fresco</p>
+        <h2 class="section-title reveal">Presence That Naturally <em>Earns Attention</em></h2>
+        <p class="lead reveal">Fresco Fragrances creates modern scents for people who value confidence, presence and effortless sophistication.</p>
+        <p class="reveal">We believe a fragrance is more than something you wear — it is an expression of individuality. Each Fresco creation is designed to complement the person wearing it: refined, distinctive and quietly confident, from the first moment of the day well into the evening.</p>
+        <p class="reveal">Our aim is simple. To create fragrances that become part of your identity — something people recognise, and remember.</p>
+        <img class="signature reveal" src="assets/fresco-logo-crimson.png" alt="Fresco" />
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="values">
+      <div class="values__grid">
+        <article class="card reveal">
+          <span class="card__num">01</span>
+          <h3>Confidence</h3>
+          <p>Fragrances that never need to shout. Quiet assurance, worn with ease.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__num">02</span>
+          <h3>Character</h3>
+          <p>Distinctive compositions with an unmistakable sense of identity.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__num">03</span>
+          <h3>Sophistication</h3>
+          <p>Modern, refined and effortlessly considered — from bottle to box.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>Fresco</span><i>✦</i><span><em>Fragrances</em></span><i>✦</i><span>Confidence</span><i>✦</i><span><em>Presence</em></span><i>✦</i><span>Individuality</span><i>✦</i>
+        <span>Fresco</span><i>✦</i><span><em>Fragrances</em></span><i>✦</i><span>Confidence</span><i>✦</i><span><em>Presence</em></span><i>✦</i><span>Individuality</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- SEDUCTION V1 — COMING SOON -->
+    <section class="soon" id="seduction">
+      <div class="soon__visual reveal">
+        <div class="soon__glow"></div>
+        <img src="assets/seduction-v1.jpg" alt="Seduction V1 by Fresco Fragrances" />
+      </div>
+      <div class="soon__copy">
+        <p class="eyebrow eyebrow--pink reveal">Coming Soon</p>
+        <h2 class="section-title reveal">Seduction <em class="pink">V1</em></h2>
+        <p class="soon__script reveal">Eau de parfum</p>
+        <p class="reveal">The next chapter from the House of Fresco. A new expression of confidence and allure — crafted with the same attention to detail that defines every Fresco creation.</p>
+        <p class="reveal soon__muted">Be among the first to experience Seduction V1. Join the waitlist for early access on release.</p>
+        <form class="waitlist reveal" id="waitlistForm">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn--dark"><span>Notify Me</span></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- CRAFT / Packaging -->
+    <section class="craft" id="craft">
+      <div class="craft__head">
+        <p class="eyebrow reveal">The Craft</p>
+        <h2 class="section-title reveal">Presented with <em>Intention</em></h2>
+      </div>
+      <div class="craft__grid">
+        <figure class="craft__big reveal">
+          <img src="assets/sensation-botanical.jpg" alt="Sensation V1 among botanicals" />
+          <figcaption><span>01</span> The Fragrance — composed to be recognised and remembered.</figcaption>
+        </figure>
+        <figure class="craft__small reveal">
+          <img src="assets/packaging.jpg" alt="Fresco box and branded mailer" />
+          <figcaption><span>02</span> The Presentation — textured ivory box, signature Fresco mailer.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Feature product (compact) -->
+    <section class="feature">
+      <div class="feature__media reveal">
+        <img src="assets/sensation-v1-cutout.png" alt="Sensation V1" />
+      </div>
+      <div class="feature__copy">
+        <p class="eyebrow reveal">Now Available</p>
+        <h3 class="reveal">Sensation V1</h3>
+        <p class="reveal">Freshness that speaks for itself. Confidence that leaves an impression. A modern masculine fragrance — fresh, clean and distinctive.</p>
+        <div class="feature__meta reveal">
+          <span>Eau de Parfum</span><span>50 ml</span><span>$200 AUD</span>
+        </div>
+        <button class="btn btn--dark reveal" data-add="sensation-v1"><span>Add to Bag</span></button>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="newsletter">
+      <div>
+        <h3>Join the <em>House of Fresco</em></h3>
+        <p>New releases, private previews and exclusive offers — delivered first to our community.</p>
+      </div>
+      <form class="newsletter__form" id="newsForm">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit" aria-label="Subscribe">
+          <svg viewBox="0 0 24 24"><path d="M4 12h15M14 7l5 5-5 5"/></svg>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="assets/fresco-logo-crimson.png" alt="Fresco Fragrances" />
+        <p>Modern fragrances that don’t demand attention — they naturally earn it.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Shop</h4>
+        <a href="#collection">All Fragrances</a>
+        <a href="#collection">Sensation V1</a>
+        <a href="#seduction">Seduction V1 — Soon</a>
+      </div>
+      <div class="footer__col">
+        <h4>House</h4>
+        <a href="#house">Our Story</a>
+        <a href="#craft">The Craft</a>
+        <a href="#newsletter">Community</a>
+      </div>
+      <div class="footer__col">
+        <h4>Client Care</h4>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Fresco Fragrances. All rights reserved.</span>
+      <span class="pay">Visa · Mastercard · Amex · Apple Pay · Shop Pay</span>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping bag">
+    <div class="drawer__head">
+      <h3>Your Bag <span id="drawerCount">(0)</span></h3>
+      <button class="icon-btn" id="cartClose" aria-label="Close">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer__ship"><p>Complimentary express shipping across Australia.</p></div>
+    <div class="drawer__body" id="drawerBody"></div>
+    <div class="drawer__foot">
+      <div class="drawer__total"><span>Subtotal</span><span id="subtotal">$0.00 AUD</span></div>
+      <p class="drawer__note">Taxes included. Shipping calculated at checkout.</p>
+      <button class="btn btn--dark btn--block" id="checkout"><span>Checkout</span></button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast">Added to your bag</div>
+
+  <script src="app.js"></script>
+  <script type="module" src="scene.js"></script>
+</body>
+</html>
